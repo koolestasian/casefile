@@ -3,6 +3,8 @@
 
 **Technical lead: Kevin Pham — system architecture, performance optimization and evaluation.**
 
+Benchmark write-up: [Matching stolen property to pawn records](https://khanhpham.dev/casefile.html).
+
 Casefile connects related burglary reports, matches stolen property against pawn
 records, and assembles a reviewable lead packet. Its central design separates
 flexible language-model work from decisions that need exact, reproducible checks.
